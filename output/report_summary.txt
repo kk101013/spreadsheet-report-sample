@@ -1,0 +1,8 @@
+スプレッドシート用レポート作成結果
+====================================
+- 入力行数          : 12 行
+- 日次集計行数      : 4 行
+- チャネル集計行数  : 2 行
+- 日次CSV           : spreadsheet_daily.csv
+- チャネル別CSV     : spreadsheet_channel_summary.csv
+- 確認用Excel       : spreadsheet_report.xlsx
